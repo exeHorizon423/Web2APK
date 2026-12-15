@@ -99,7 +99,7 @@ Web2APK/
 ### Build & Run
 # 1. Clone the repository
 ```
-git clone https://github.com/<your-username>/Web2APK.git
+git clone https://github.com/exeHorizon423/Web2APK.git
 ```
 ```
 cd Web2APK
