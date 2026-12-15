@@ -118,4 +118,7 @@ This repository includes `.github/workflows/android-build.yml`, which automatica
 - **Language:** Kotlin + Java (standalone runtime template)
 - **UI:** Jetpack Compose, Material Design 3, Navigation Compose
 - **Persistence:** DataStore Preferences + Local JSON & File Storage
-- **Security & Packaging:** Pure-Kotlin Binary AXML/ARSC encoders, Aligned ZIP writer, PKCS#12 RSA-2048, JAR v1 & APK Signature Scheme v2
+- **Security & Packaging:** Pure-Kotlin Binary AXML/ARSC encoders, Aligned ZIP writer, PKCS#12 RSA-2048, JAR v1 & APK Signature Scheme v
+- 
+## LICENSE
+**[LICENSE](https://github.com/exeHorizon423/Web2APK/blob/main/LICENSE)**
