@@ -124,13 +124,10 @@ This repository includes `.github/workflows/android-build.yml`, which automatica
 **[LICENSE](https://github.com/exeHorizon423/Web2APK/blob/main/LICENSE)**
 
 
+## Screenshots
 
-<h2 align="center">📸 Screenshots</h2>
-
-<p align="center">
-  <img src="screenshots/main-builder.jpg" width="48%">
-  <img src="screenshots/app-identity.jpg" width="48%">
-  <img src="screenshots/runtime-configuration.jpg" width="48%">
-  <img src="screenshots/built-apks.jpg" width="48%">
-  <img src="screenshots/apk-signing.jpg" width="48%">
-</p>
+![Main Builder](screenshots/main-builder.jpg)
+![App Identity](screenshots/app-identity.jpg)
+![Runtime Configuration](screenshots/runtime-configuration.jpg)
+![Built APKs](screenshots/built-apks.jpg)
+![APK Signing](screenshots/apk-signing.jpg)
