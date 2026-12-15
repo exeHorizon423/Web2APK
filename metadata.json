@@ -1,0 +1,6 @@
+{
+  "name": "Web2APK",
+  "description": "Convert index.html and web projects into signed, installable Android APKs directly on your phone without a PC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

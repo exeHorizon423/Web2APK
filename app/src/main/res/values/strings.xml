@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Web2APK</string>
+    <string name="nav_builder">Builder</string>
+    <string name="nav_apps">Built APKs</string>
+    <string name="nav_signing">Signing</string>
+    <string name="hero_badge">ON-DEVICE COMPILER</string>
+    <string name="hero_title">HTML to APK, Zero PC</string>
+    <string name="hero_subtitle">Bundle index.html, CSS, JS, and assets into a real signed Android APK right on your device.</string>
+    <string name="action_build_apk">Build Signed APK</string>
+    <string name="action_building">Building APK…</string>
+    <string name="action_preview_html">Live Preview</string>
+    <string name="action_install_apk">Install APK</string>
+    <string name="action_save_downloads">Save to Downloads</string>
+    <string name="action_share_apk">Share APK</string>
+    <string name="empty_apps_title">No APKs Built Yet</string>
+    <string name="empty_apps_subtitle">Import an index.html file or paste your web code in the Builder tab to compile your first standalone Android app.</string>
+    <string name="error_invalid_package">Enter a valid package ID (e.g. com.example.myapp)</string>
+    <string name="error_missing_html">Provide an index.html file or HTML code to build.</string>
+</resources>
