@@ -97,15 +97,19 @@ Web2APK/
 - Note: The Gradle task `:app:compileWebRuntimeDex` automatically compiles `app/src/template/java/com/web2apk/runtime/WebAppActivity.java` using `javac` and Android SDK `d8` before packaging the app.
 
 ### Build & Run
-```bash
 # 1. Clone the repository
+```
 git clone https://github.com/<your-username>/Web2APK.git
+```
+```
 cd Web2APK
-
+```
 # 2. Build the debug APK
+```
 ./gradlew :app:assembleDebug
-
+```
 # 3. Run the APK compiler verification test (validates aapt2 & apksigner v2)
+```
 ./gradlew :app:testDebugUnitTest --tests "com.example.ApkBuilderVerificationTest"
 ```
 
@@ -126,8 +130,12 @@ This repository includes `.github/workflows/android-build.yml`, which automatica
 
 ## Screenshots
 
-![Main Builder](screenshots/main-builder.jpg)
-![App Identity](screenshots/app-identity.jpg)
-![Runtime Configuration](screenshots/runtime-configuration.jpg)
-![Built APKs](screenshots/built-apks.jpg)
-![APK Signing](screenshots/apk-signing.jpg)
+![Main Builder](main-builder.jpg)
+
+![App Identity](app-identity.jpg)
+
+![Runtime Configuration](runtime-configuration.jpg)
+
+![Built APKs](built-apks.jpg)
+
+![APK Signing](apk-signing.jpg)
